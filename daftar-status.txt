@@ -1,1 +1,1 @@
-{"isi":"{\"dibuat\":1798123467706,\"status\":{\"793c50e0bd2eded0d30a\":[1798123467686,\"2027-06-24\",3]}}","tanda":"7jDInk2HqCVL1OkxrF29fnlR7z7aeDK+MPZAoHJ1UAjYD/j1yF1Fav+JXbV2x/1qce9XAWf3fpoC0D2ORVNXBA=="}
+{"isi":"{\"dibuat\":1798123504409,\"status\":{\"793c50e0bd2eded0d30a\":[1798123467686,\"2027-06-24\",3],\"75bb305bf52ece09dc97\":[1798123504395,\"\",30]}}","tanda":"dEmUJ73fq1FPDL+FdxasiTb5l1xHtMs/mBv3/OONiQhgS9lKhqm5PW//UiEMtsxavVhABBZq7N0uGai6u1gTDA=="}
